@@ -21,6 +21,4 @@ embarquée **Nvidia Jetson Nano**.
 - Nvidia Jetson Nano
 - Évaluation de modèles : accuracy, F1-score, matrice de confusion
 
-## Auteur
 
-Hela Hamouda — Élève ingénieure en Génie Électrique, ENIT
