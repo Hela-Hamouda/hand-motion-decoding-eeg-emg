@@ -20,5 +20,6 @@ embarquée **Nvidia Jetson Nano**.
 - Machine Learning (Random Forest)
 - Nvidia Jetson Nano
 - Évaluation de modèles : accuracy, F1-score, matrice de confusion
+- 📄 **[Rapport complet du projet (PDF)](Rapport_PFA2_Decodage_EEG_EMG.pdf)**
 
 
