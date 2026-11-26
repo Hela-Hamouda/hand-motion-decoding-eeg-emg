@@ -8,6 +8,8 @@ Applications visées : prothèses myoélectriques et rééducation neuromotrice.
 
 > Projet de Fin d'Année 2 réalisé à l'École Nationale d'Ingénieurs de Tunis (ENIT), Département Génie Électrique. Soutenu le 29/04/2026.
 
+> **État du dépôt** — ce dépôt documente actuellement la méthode et les résultats du projet. Le code source (extraction des caractéristiques, entraînement des CNN, modules de fusion et interfaces graphiques) sera ajouté prochainement.
+
 ---
 
 ## 1. Principe de fonctionnement
@@ -45,7 +47,7 @@ Sujet ───┤                                                              
 
 Les signaux EEG fournis ont été débruités par analyse en composantes indépendantes (ICA, algorithme Infomax) pour retirer les artefacts oculaires. Les impédances d'électrodes étaient maintenues sous 15 kΩ.
 
-**Les données ne sont pas incluses dans ce dépôt** (volume trop important). Elles sont disponibles publiquement sur GigaDB ; placer les fichiers `.mat` dans `data/` avant exécution.
+**Les données ne sont pas incluses dans ce dépôt** (volume trop important). Elles sont disponibles publiquement sur GigaDB.
 
 ---
 
@@ -139,21 +141,7 @@ Métriques détaillées du CNN EEG : précision 86,24 %, rappel 86,10 %.
 
 ---
 
-## 7. Environnement et exécution
-
-**Prérequis :** Python 3, Anaconda, TensorFlow / Keras, scikit-learn, SciPy, NumPy, PyWavelets.
-
-```bash
-git clone https://github.com/<utilisateur>/<nom-du-depot>.git
-cd <nom-du-depot>
-pip install -r requirements.txt
-```
-
-Placer ensuite les fichiers `.mat` téléchargés depuis GigaDB dans `data/`, puis exécuter les notebooks dans l'ordre : extraction des caractéristiques → entraînement → fusion. Les interfaces graphiques se lancent depuis `interfaces/`.
-
----
-
-## 8. Compétences mises en œuvre
+## 7. Compétences mises en œuvre
 
 - Traitement du signal physiologique : Welch, DWT, modélisation autorégressive, paramètres de Hjorth, mesures d'entropie
 - Extraction et sélection de caractéristiques multimodales
@@ -164,9 +152,9 @@ Placer ensuite les fichiers `.mat` téléchargés depuis GigaDB dans `data/`, pu
 
 ---
 
-## 9. Auteurs
+## 8. Auteurs
 
-**Aya Jouini** et **Hela Hamouda** — élèves ingénieures en Génie Électrique, ENIT
+**Hela Hamouda** et **Aya Jouini**  — élèves ingénieures en Génie Électrique, ENIT
 Encadrant : **M. Zied Lachiri**
-Jury : Mme Aicha Bouzid (présidente), Mme Sawssen Lahiani (rapporteure)
+
 Année universitaire 2025/2026
